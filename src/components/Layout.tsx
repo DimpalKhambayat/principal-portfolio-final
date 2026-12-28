@@ -2,15 +2,9 @@ import { ReactNode, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
+import { BackToTop } from './BackToTop';
 
-const PAGE_TITLES: Record<string, string> = {
-  '/': 'Dr. Rhea Kapoor | Principal — Veyra Institute of Academic Excellence',
-  '/about': 'About Dr. Rhea Kapoor | Principal Portfolio',
-  '/vision': 'Academic Vision | Dr. Rhea Kapoor',
-  '/leadership': 'Leadership & Initiatives | Dr. Rhea Kapoor',
-  '/achievements': 'Achievements & Milestones | Dr. Rhea Kapoor',
-  '/contact': 'Contact | Office of the Principal — Dr. Rhea Kapoor',
-};
+const SITE_TITLE = 'Dr. Rhea Kapoor – Portfolio';
 
 interface LayoutProps {
   children: ReactNode;
@@ -21,7 +15,7 @@ export function Layout({ children }: LayoutProps) {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
-    document.title = PAGE_TITLES[pathname] ?? PAGE_TITLES['/'];
+    document.title = SITE_TITLE;
   }, [pathname]);
 
   return (
@@ -37,6 +31,7 @@ export function Layout({ children }: LayoutProps) {
         {children}
       </main>
       <Footer />
+      <BackToTop />
     </div>
   );
 }

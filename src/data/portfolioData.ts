@@ -1,5 +1,5 @@
 export const MEDIA = {
-  heroPortrait: '/assets/aistudio/file_00000000d7149211bac9487da629a86d_97fdf225.png',
+  heroPortrait: '/assets/aistudio/dr_rhea_kapoor_portrait.jpg',
   campusLibrary: '/src/assets/images/campus_architecture_library_1798268021592.jpg',
   studentsForum: '/src/assets/images/students_collaboration_forum_1798268020138.jpg',
   facultyResearch: '/src/assets/images/faculty_research_innovation_1798268022506.jpg',
@@ -20,9 +20,7 @@ export const PROFILE = {
 };
 
 export const FOOTER_LINKS = {
-  developerName: 'Dimpal Khambayat',
-  developerPortfolio: 'https://dimpalkhambayat.github.io/dimpal-portfolio-website/',
-  incubationCentre: 'DYPCOEI Incubation Centre',
+  creditLabel: 'Designed by Incubation Center, DYPCOEI',
   incubationWebsite: 'https://dypcoeiincubationcentre.com/',
   copyright: '© 2026 Dr. Rhea Kapoor. All rights reserved.',
   disclaimer:

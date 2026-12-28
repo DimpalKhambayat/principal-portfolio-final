@@ -53,43 +53,26 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Project Credits & Incubation Links */}
+          {/* Institutional Credit */}
           <div className="lg:col-span-4">
             <h2 className="font-serif text-lg font-medium text-[#FFFFFF]">
-              Project Credits
+              Institutional Credit
             </h2>
             <div className="mt-2 h-[2px] w-8 rounded-full bg-[#C58B91]" aria-hidden="true" />
-            <div className="mt-4 space-y-5 text-sm">
-              <div>
-                <p className="text-xs text-[#D9C7EA]">Developed by</p>
-                <p className="mt-0.5 font-medium text-[#FFFFFF]">
-                  {FOOTER_LINKS.developerName}
-                </p>
-                <a
-                  href={FOOTER_LINKS.developerPortfolio}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 inline-flex items-center gap-1 break-all text-xs text-[#FFFFFF] underline decoration-[#C58B91] underline-offset-4 transition-colors duration-200 hover:text-[#E8BDC1]"
-                >
-                  <span>My Portfolio</span>
-                  <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                </a>
-              </div>
-
-              <div className="border-t border-[#A98BCB]/35 pt-4">
-                <p className="font-medium text-[#FFFFFF]">
-                  {FOOTER_LINKS.incubationCentre}
-                </p>
-                <a
-                  href={FOOTER_LINKS.incubationWebsite}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 inline-flex items-center gap-1 text-xs text-[#FFFFFF] underline decoration-[#C58B91] underline-offset-4 transition-colors duration-200 hover:text-[#E8BDC1]"
-                >
-                  <span>Incubation Centre Website</span>
-                  <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                </a>
-              </div>
+            <div className="mt-4 space-y-3 text-sm">
+              <p className="leading-relaxed text-[#E7DCF2]">
+                Created as an illustrative academic leadership portfolio for an educational
+                incubation initiative.
+              </p>
+              <a
+                href={FOOTER_LINKS.incubationWebsite}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-medium text-[#FFFFFF] underline decoration-[#C58B91] underline-offset-4 transition-colors duration-200 hover:text-[#E8BDC1]"
+              >
+                <span>{FOOTER_LINKS.creditLabel}</span>
+                <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
             </div>
           </div>
         </div>
